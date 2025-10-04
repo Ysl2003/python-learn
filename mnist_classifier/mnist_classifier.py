@@ -2,6 +2,8 @@ import torch
 from torch.utils.data import DataLoader
 from torchvision import datasets, transforms
 
+print(">----<")
+
 # 1. 定义数据预处理
 transform = transforms.Compose([
     transforms.Resize((224, 224)),      # 调整图片大小
